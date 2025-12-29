@@ -7,7 +7,7 @@ const createTokenAndSaveCookie = (userId, res) => {
 
   res.cookie("jwt", token, {
     httpOnly: true,
-    secure: false,    
+    secure: true,    
     sameSite: "lax",  
     maxAge: 10 * 24 * 60 * 60 * 1000,
   });
