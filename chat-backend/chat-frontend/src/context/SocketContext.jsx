@@ -18,7 +18,7 @@ export const SocketProvider = ({ children }) => {
   useEffect(() => {
     if (!authUser) return;
 
-    const socket = io("http://localhost:4000", {
+    const socket = io("https://chat-app-2-ge17.onrender.com", {
       query: {
         userId: authUser.user._id,
       },

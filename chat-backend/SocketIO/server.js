@@ -6,7 +6,7 @@ const app=express();
 const server=http.createServer(app);
 const io=new Server(server,{
     cors:{
-        origin:"http://localhost:3000",
+        origin:"https://chat-app-2-ge17.onrender.com",
         methods:["GET","POST"],
     }
 })
