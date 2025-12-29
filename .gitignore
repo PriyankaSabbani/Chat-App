@@ -1,17 +1,2 @@
-# chat-backend/*.env
-# **/node_modules/
-
-# dependencies
-node_modules/
+chat-backend/.env
 **/node_modules/
-
-# env files
-.env
-**/.env
-
-# build outputs
-dist/
-build/
-
-# logs
-npm-debug.log*
